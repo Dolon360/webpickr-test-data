@@ -1,0 +1,7 @@
+state,what_changed,pagespeed_mobile_runs,lcp_s,cls,speed_index_s,requests,transferred_kb,resources_kb,load_s,keycdn_singapore_ttfb_ms_runs
+A,"LiteSpeed Cache 7.9.4 defaults (page cache on, all page optimization off)","96; 96; 96",2.4,0,4.2,29,382,664,1.85,"35.7; 35.37; 36.12"
+B1a,"A + CSS Minify, Font Display Swap, HTML Minify, Remove Query Strings, Remove WordPress Emoji, Remove Noscript Tags, Lazy Load Images, Add Missing Sizes, Browser Cache","100; 100; 99",1.4,0.045,"2.3; 2.3; 2.9",17,112,377,1.20,"33.2; 37.53; 34.92"
+B1b,"B1a + JS Minify + Load JS Deferred","100; 98; 98","1.4; 1.2; 1.2",0.045,"2.4; 3.7; 3.7",21,119,384,1.40,"33.73; 35.88; 45.12"
+B2,"B1a + Guest Mode + Guest Optimization","98; 98; 98",1.1,0,3.8,17,119,383,1.24,"36.73; 32.43; 35.57"
+C,"B1b + QUIC.cloud (anonymous) + CSS Combine + Generate UCSS + Load CSS Asynchronously","100; 100; 100",1.2,0.045,2.4,12,106,375,1.09,"34.82; 33.63; 36.67"
+F,"B1b + wp-post-image excluded from lazy load (featured image = LCP element)","100; 100; 100",1.2,0,1.1,21,119,384,1.35,
